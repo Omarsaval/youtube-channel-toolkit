@@ -11,10 +11,10 @@ La idea es documentar un flujo sencillo y reutilizable, y compartirlo para que o
 ## Flujo de trabajo
 
 1. Define audiencia, objetivo y propuesta en [brief de video](templates/brief-video.md).
-2. Desarrolla el contenido con la [plantilla de guion](templates/guion-video.md).
-3. Deriva clips verticales con la [plantilla de Shorts](templates/shorts.md).
-4. Revisa la [lista de publicación](templates/checklist-publicacion.md).
-5. Registra resultados en la [plantilla de análisis](templates/analisis-rendimiento.md) y anota un experimento para el próximo video.
+2. Desarrolla el contenido con la [plantilla de guion](KIT.md#guion-de-video).
+3. Deriva clips verticales con la [plantilla de Shorts](KIT.md#plan-de-youtube-short).
+4. Revisa la [lista de publicación](KIT.md#lista-de-publicación).
+5. Registra resultados en la [plantilla de análisis](KIT.md#revisión-de-rendimiento) y anota un experimento para el próximo video.
 
 ## Cómo usarlo
 
